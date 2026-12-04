@@ -1,0 +1,15 @@
+[project]
+name = "eval-awareness-caveats"
+version = "0.1.0"
+description = "How often AI safety papers, posts and system cards caveat their results with eval awareness, 2022-2026."
+requires-python = ">=3.12"
+dependencies = [
+    "requests",
+    "beautifulsoup4",
+    "lxml",
+    "pypdf",
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "openai>=1.90",
+]

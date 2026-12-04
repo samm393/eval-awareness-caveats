@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+uv.lock
+data/fulltext/
+data/arxiv_pages/
+data/*.log
+figures/*.pdf
